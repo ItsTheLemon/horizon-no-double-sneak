@@ -1,0 +1,35 @@
+id = "no_double_sneak"
+name = "No Double Sneak"
+version = "1.1.0"
+authors = ["Blackilykat (original)", "ItsTheLemon (Horizon port)"]
+license = "MIT"
+# A native mod: Rust in src/, compiled by the launcher against the game build [native] pins.
+api = "0.2"
+side = "client"
+capabilities = ["registries"]
+description = "Fixes the sneak animation playing twice on laggy servers (MC-159163). Unofficial Horizon port of No Double Sneak by Blackilykat, https://github.com/Blackilykat/no_double_sneak."
+credits = "Original mod: No Double Sneak by Blackilykat, https://modrinth.com/mod/no-double-sneak"
+homepage = "https://github.com/ItsTheLemon/horizon-no-double-sneak"
+
+[native]
+game = "26.4.1"
+horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+mixins = "4b21053b491513f3991272cca1898e39889de06c"
+
+# mixin/ClientPlayNetworkHandlerMixin.java: @Inject before SynchedEntityData.assignValues in
+# ClientPacketListener.handleSetEntityData. Horizon hands every play packet to
+# Game::apply_packet, which passes it on to apply_packet_body; this wraps that call and
+# rewrites the packet (a wrapper, with the same signature as ChatNotify's, so that both mods fit in one build).
+[[native.mixin]]
+id = "client_play_network_handler_mixin"
+target = "horizon_client::game::remote::Game<'_>::apply_packet"
+kind = "WRAP_OPERATION"
+selector = "self.apply_packet_body"
+ordinal = 0
+require = 1
+helper = "src/mixin/client_play_network_handler_mixin.rs"
+bindings = [
+    { name = "game", ty = "&mut Game<'_>", value = "$receiver" },
+    { name = "packet", ty = "::horizon_protocol::packets::play::Clientbound", value = "$arg0" },
+    { name = "operation", ty = "impl FnOnce(&mut Game<'_>, ::horizon_protocol::packets::play::Clientbound) -> Result<()>", value = "$operation" },
+]
