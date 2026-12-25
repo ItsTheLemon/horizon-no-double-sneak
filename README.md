@@ -14,6 +14,7 @@ A port of the Fabric mod [No Double Sneak](https://modrinth.com/mod/no-double-sn
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [1.1.0-h1](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/tag/v1.1.0-h1) | [no_double_sneak-1.1.0-h1.hmod](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/download/v1.1.0-h1/no_double_sneak-1.1.0-h1.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [1.1.0](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/tag/v1.1.0) | [no_double_sneak-1.1.0.hmod](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/download/v1.1.0/no_double_sneak-1.1.0.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [1.1.0-26.3](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/tag/v1.1.0-26.3) | [no_double_sneak-1.1.0-26.3.hmod](https://github.com/ItsTheLemon/horizon-no-double-sneak/releases/download/v1.1.0-26.3/no_double_sneak-1.1.0-26.3.hmod) |
 
