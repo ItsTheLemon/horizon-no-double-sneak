@@ -8,7 +8,7 @@ A port of the Fabric mod [No Double Sneak](https://modrinth.com/mod/no-double-sn
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Sneaking in third person](screenshots/sneak.jpg)
+![Sneaking plays once each time](screenshots/sneak.gif)
 
 ## Download
 
@@ -47,8 +47,8 @@ With this mod the game keeps the pose you already have. You sneak once and you s
 
 Taken in game with this port, on Minecraft 26.4.1.
 
-![And standing up again](screenshots/up.jpg)
-*And standing up again*
+![Sneaking in third person](screenshots/still.jpg)
+*Sneaking in third person*
 
 ## Differences from the Fabric mod
 
